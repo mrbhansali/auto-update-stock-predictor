@@ -43,7 +43,7 @@ Create a Python environment and install required libraries:
 Run:
 
 ```bash
-python /tmp/workspace/mrbhansali/auto-update-stock-predictor/data.py
+python data.py
 ```
 
 ### 2) Build processed dataset
@@ -55,7 +55,7 @@ Use `extract_features()` and `generate_target()` from `data.py` or the orchestra
 Run:
 
 ```bash
-python /tmp/workspace/mrbhansali/auto-update-stock-predictor/new.py
+python new.py
 ```
 
 ### 4) Run auto-improvement loop
@@ -63,7 +63,7 @@ python /tmp/workspace/mrbhansali/auto-update-stock-predictor/new.py
 Run:
 
 ```bash
-python /tmp/workspace/mrbhansali/auto-update-stock-predictor/loop.py
+python loop.py
 ```
 
 ## Notes
